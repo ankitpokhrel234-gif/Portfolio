@@ -1,0 +1,43 @@
+:root {
+  --bg: #0d111f;
+  --card: #1a2236;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --brand: #ff914d;   /* orange */
+  --brand-2: #38bdf8; /* blue */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: var(--card) !important;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  background: linear-gradient(120deg, var(--brand), var(--brand-2));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero {
+  background: linear-gradient(180deg, rgba(255,145,77,.18), rgba(56,189,248,.1));
+}
+
+footer {
+  background: rgba(255,255,255,.05);
+}
+
+pre {
+  background: #111827;
+  color: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  overflow-x: auto;
+}

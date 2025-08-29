@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML Basics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Portfolio</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2>Understanding HTML</h2>
+    <p>
+      HTML (HyperText Markup Language) is the backbone of web pages. It defines the structure and layout of content. 
+      Let's look at some practical examples of HTML elements.
+    </p>
+
+    <!-- Section 1: Headings -->
+    <section class="mb-5">
+      <h3>1. Headings</h3>
+      <p>Headings define titles and subtitles. HTML provides six levels of headings:</p>
+      <pre><code>&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;</code></pre>
+      <div class="p-3 border rounded">
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+      </div>
+    </section>
+
+    <!-- Section 2: Paragraphs & Links -->
+    <section class="mb-5">
+      <h3>2. Paragraphs and Links</h3>
+      <pre><code>&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</code></pre>
+      <div class="p-3 border rounded">
+        <p>This is a paragraph explaining HTML basics.</p>
+        <a href="https://example.com" target="_blank">Visit Example</a>
+      </div>
+    </section>
+
+    <!-- Section 3: Lists -->
+    <section class="mb-5">
+      <h3>3. Lists</h3>
+      <p>HTML supports ordered and unordered lists:</p>
+      <pre><code>&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+  &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+      <div class="p-3 border rounded">
+        <ul>
+          <li>Apple</li>
+          <li>Banana</li>
+        </ul>
+        <ol>
+          <li>Step One</li>
+          <li>Step Two</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 4: Table -->
+    <section class="mb-5">
+      <h3>4. Tables</h3>
+      <pre><code>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Age&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Ankit&lt;/td&gt;&lt;td&gt;22&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+      <div class="p-3 border rounded">
+        <table class="table table-bordered">
+          <tr><th>Name</th><th>Age</th></tr>
+          <tr><td>Ankit</td><td>21</td></tr>
+          <tr><td>Panchu</td><td>20</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Forms -->
+    <section class="mb-5">
+      <h3>5. Forms</h3>
+      <pre><code>&lt;form&gt;
+  &lt;input type="text" placeholder="Enter name"&gt;
+  &lt;input type="email" placeholder="Enter email"&gt;
+  &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      <div class="p-3 border rounded">
+        <form>
+          <input type="text" class="form-control mb-2" placeholder="Enter name">
+          <input type="email" class="form-control mb-2" placeholder="Enter email">
+          <button class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-3 text-center border-top">
+    <small>© 2025 Ankit Pokhrel</small>
+  </footer>
+</body>
+</html>

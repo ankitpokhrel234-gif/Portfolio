@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Basics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Portfolio</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h2>JavaScript (Behavior)</h2>
+    <p>
+      JavaScript also is a programming language with a wide range of applications in making sites interactive and in animations.
+      JavaScript works alongside HTML and CSS, the codes that define the structure of a web page and the way it is styled.
+      JavaScript defines how the web page should behave when an event such as a click, form submission or even a mouse move happens.
+      It works on every current browser and can be used to run web programs natively on the client-side, making web-based programs faster and responsive.
+    </p>
+
+    <h3>How it works</h3>
+    <p>
+      When a web page is loaded, the browser creates a Document Object Model (DOM) that represents the structure of the page.
+      JavaScript is able to access and change this DOM and so it may add, revise or delete content, or modify the style or layout without reloading the page.
+      JavaScript enhances the user experience, as it reacts to events performing real-time programming scripts, and implements interactive applications such as slideshows,
+      verification of forms, and real-time updates of content.
+    </p>
+
+    <h3>Example 1: Simple Alert</h3>
+    <pre><code>&lt;script&gt;
+function greet() {
+  alert("Hello from JavaScript!");
+}
+&lt;/script&gt;
+
+&lt;button onclick="greet()"&gt;Click Me&lt;/button&gt;</code></pre>
+    <button class="btn btn-success mt-2" onclick="alert(' Hello from Ankit!')">Click Me</button>
+
+    <h3 class="mt-5">Example 2: Changing Content</h3>
+    <p id="changeText">This text will change when you click the button.</p>
+    <button class="btn btn-primary" onclick="document.getElementById('changeText').innerText = 'The text has changed!'">Change Text</button>
+
+    <h3 class="mt-5">Example 3: Simple Calculator</h3>
+    <p>Enter two numbers and click "Add":</p>
+    <input type="number" id="num1" placeholder="Number 1">
+    <input type="number" id="num2" placeholder="Number 2">
+    <button class="btn btn-warning" onclick="calculateSum()">Add</button>
+    <p id="sumResult"></p>
+    <script>
+      function calculateSum() {
+        const a = parseFloat(document.getElementById('num1').value);
+        const b = parseFloat(document.getElementById('num2').value);
+        document.getElementById('sumResult').innerText = 'Sum: ' + (a + b);
+      }
+    </script>
+
+    <h3 class="mt-5">Example 4: Mouse Hover Event</h3>
+    <p id="hoverText" onmouseover="hoverMessage()" onmouseout="resetMessage()">Hover over this text to see a message.</p>
+    <script>
+      function hoverMessage() {
+        document.getElementById('hoverText').innerText = "You're hovering over me!";
+      }
+      function resetMessage() {
+        document.getElementById('hoverText').innerText = "Hover over this text to see a message.";
+      }
+    </script>
+
+    <h3 class="mt-5">Example 5: Changing Background Color</h3>
+    <button class="btn btn-info" onclick="document.body.style.backgroundColor = '#f0e68c'">Change Background Color</button>
+
+  </main>
+
+  <footer class="py-3 text-center border-top">
+    <small>© 2025 Ankit Pokhrel</small>
+  </footer>
+</body>
+</html>
